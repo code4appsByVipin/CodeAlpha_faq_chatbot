@@ -23,3 +23,10 @@ Streamlit
 Sentence Transformers 
 PyTorch 
 Transformers (optional for LLM integration)
+
+⚙️ How It Works
+FAQ questions are embedded using Sentence Transformer model
+User input is converted into vector embeddings
+Cosine similarity is used to find the closest match
+If confidence is high → direct FAQ answer is returned
+If confidence is low → retrieved context is used for AI-style response (RAG)
